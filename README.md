@@ -71,3 +71,8 @@ DIVIDE([Total Profit], [Total Revenue], 0)
 -- 5. Total Orders
 Total Orders = DISTINCTCOUNT(Transactions[TransactionID])
 ```
+## 💡 Insight & advice
+
+* **Customer Retention & Win-Back:** Customers from lower recency (at risk) groups account for [X%] of past sales. Offering a win-back incentive to re-attract these customers can help preserve [R X] in regular sales revenue.
+* **Store and outlet price promotions:** Whilst high selling stores/ outlets support leading edge sales performance – price promotions differ between stores. Analysing price promotion levels on low margin products assists to safeguard net profits.
+* **Areas for growth:** Monitoring sales volumes and average spend within specific geographical areas (Gauteng, Western Cape and KwaZulu Natal) enables identification of where to optimally deploy localised sales offers and manage product supply to maximise benefit.
