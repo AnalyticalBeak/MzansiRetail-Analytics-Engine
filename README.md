@@ -76,3 +76,19 @@ Total Orders = DISTINCTCOUNT(Transactions[TransactionID])
 * **Customer Retention & Win-Back:** Customers from lower recency (at risk) groups account for [X%] of past sales. Offering a win-back incentive to re-attract these customers can help preserve [R X] in regular sales revenue.
 * **Store and outlet price promotions:** Whilst high selling stores/ outlets support leading edge sales performance – price promotions differ between stores. Analysing price promotion levels on low margin products assists to safeguard net profits.
 * **Areas for growth:** Monitoring sales volumes and average spend within specific geographical areas (Gauteng, Western Cape and KwaZulu Natal) enables identification of where to optimally deploy localised sales offers and manage product supply to maximise benefit.
+
+## ⚙️ Setup & Run Order
+
+1. **Install Python dependencies:**
+   ```bash
+   pip install -r requirements.txt
+   ```
+2. **Create & seed the PostgreSQL database (`retail_analytics_db`):**
+   Configure your database credentials in `etl_pipeline.py` and run the script to create the schema and load the South African retail dataset:
+   ```bash
+   python etl_pipeline.py
+   ```
+3. **Create the analytical views:**
+   Execute `analytics_views.sql` against `retail_analytics_db` to build `vw_customer_rfm` and `vw_store_sales_performance`.
+4. **Explore the Power BI report:**
+   Open `MzansiRetail_Dashboard.pbix` in Power BI Desktop (or launch the live interactive report linked at the top of this page).
