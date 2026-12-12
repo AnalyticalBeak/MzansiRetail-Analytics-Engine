@@ -79,16 +79,16 @@ Total Orders = DISTINCTCOUNT(Transactions[TransactionID])
 
 ## ⚙️ Setup & Run Order
 
-1. **Install Python dependencies:**
-   ```bash
-   pip install -r requirements.txt
-   ```
-2. **Create & seed the PostgreSQL database (`retail_analytics_db`):**
-   Configure your database credentials in `etl_pipeline.py` and run the script to create the schema and load the South African retail dataset:
-   ```bash
-   python etl_pipeline.py
-   ```
-3. **Create the analytical views:**
-   Execute `analytics_views.sql` against `retail_analytics_db` to build `vw_customer_rfm` and `vw_store_sales_performance`.
-4. **Explore the Power BI report:**
-   Open `MzansiRetail_Dashboard.pbix` in Power BI Desktop (or launch the live interactive report linked at the top of this page).
+1. Install python packages.
+```bash
+pip install -r requirements.txt
+```
+2. Set-up and populate database
+Edit the database details within etl_pipeline.py. Then execute this script to set up the database (called retail_analytics_db) and import the South African retail data:
+```bash
+python etl_pipeline.py
+```
+3. Generate analysis views
+Run analytics_views.sql on retail_analytics_db to produce vw_customer_rfm and vw_store_sales_performance.
+4. View Power BI dashboard
+Launch Power BI desktop and open MzansiRetail_Dashboard.pbix (or open the online version of this report – see link at the top of this web page).
