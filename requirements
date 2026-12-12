@@ -1,0 +1,4 @@
+Faker
+pandas
+SQLAlchemy
+psycopg2-binary
