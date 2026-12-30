@@ -73,7 +73,7 @@ Total Orders = DISTINCTCOUNT(Transactions[TransactionID])
 ```
 ## 💡 Insight & advice
 
-* **Customer Retention & Win-Back:** Customers from lower recency (at risk) groups account for [X%] of past sales. Offering a win-back incentive to re-attract these customers can help preserve [R X] in regular sales revenue.
+* **Customer Retention & Win-Back:** Customers from lower-scoring retention groups (`Potential Loyalist` and `At Risk`) account for **16.3%** of past sales (**R 217,350** total; R 214,500 Potential Loyalist and R 2,850 At Risk). Offering a targeted win-back incentive to re-engage these 18 customers can help preserve meaningful recurring revenue.
 * **Store and outlet price promotions:** Whilst high selling stores/ outlets support leading edge sales performance – price promotions differ between stores. Analysing price promotion levels on low margin products assists to safeguard net profits.
 * **Areas for growth:** Monitoring sales volumes and average spend within specific geographical areas (Gauteng, Western Cape and KwaZulu Natal) enables identification of where to optimally deploy localised sales offers and manage product supply to maximise benefit.
 
